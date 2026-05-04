@@ -1,0 +1,27 @@
+.crops-page {
+  padding: 40px;
+  text-align: center;
+}
+
+.crops-page h1 {
+  color: #2e7d32;
+  margin-bottom: 20px;
+}
+
+.crop-table {
+  margin: auto;
+  width: 80%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.crop-table th,
+.crop-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+}
+
+.crop-table th {
+  background: #2e7d32;
+  color: white;
+}

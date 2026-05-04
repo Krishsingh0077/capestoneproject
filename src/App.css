@@ -1,0 +1,70 @@
+import "./App.css";
+
+function App() {
+  return (
+    <div className="main">
+      {/* Navbar */}
+      <nav className="navbar">
+        <h2 className="logo">AgriCare</h2>
+
+        <ul className="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Crops</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+
+        <button className="btn">Login</button>
+      </nav>
+
+      {/* Hero Section */}
+      <section className="hero">
+        <div className="hero-text">
+          <h1>Welcome to Agriculture Management</h1>
+          <p>
+            Helping farmers with modern technology, crop management,
+            and smart agriculture solutions.
+          </p>
+
+          <button className="btn hero-btn">Explore More</button>
+        </div>
+
+        <div className="hero-img">
+          <img
+            src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6"
+            alt="Agriculture"
+          />
+        </div>
+      </section>
+
+      {/* Services Section */}
+      <section className="services">
+        <h2>Our Services</h2>
+
+        <div className="cards">
+          <div className="card">
+            <h3>Crop Monitoring</h3>
+            <p>Track crop health using modern agriculture technology.</p>
+          </div>
+
+          <div className="card">
+            <h3>Soil Testing</h3>
+            <p>Know your soil quality for better farming results.</p>
+          </div>
+
+          <div className="card">
+            <h3>Weather Updates</h3>
+            <p>Get accurate weather forecasts for farming decisions.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="footer">
+        <p>© 2026 AgriCare | All Rights Reserved</p>
+      </footer>
+    </div>
+  );
+}
+
+export default App;
